@@ -19,7 +19,6 @@ If any external packages are needed, discuss in a PR first.
 Tests require
 - pytest
 - numpy
-- pandas
 
 ### Documentation
 To build the docs, packages
